@@ -56,4 +56,9 @@ To execute the full experiment protocol, configure Ollama and Docker, then run `
 
 The fixture sources are Open-Meteo Air Quality API (`https://air-quality-api.open-meteo.com/`) and USGS FDSN Earthquake Catalog (`https://earthquake.usgs.gov/fdsnws/event/1/`). The archived inputs and their metadata are in `fixtures/sources/`.
 
-No license file is included. Making this repository public does not by itself grant permission to reuse its code or data.
+## License
+
+- **Code** (harness, scripts, tests, Docker/configuration): [Apache License 2.0](LICENSE).
+- **Data and documentation** (fixtures, expected outputs, run records, reports, docs): [CC BY 4.0](LICENSE-DATA), unless otherwise noted.
+
+Third-party software, models, and logos remain under their respective licenses/trademarks.
