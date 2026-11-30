@@ -1,0 +1,43 @@
+{
+  "title": "eab-data-engineering",
+  "description": "Execution-based benchmark artifacts for evaluating LLM-generated data pipelines across data engineering orchestrators (Airflow, n8n, Dagster, Prefect, NiFi, Kestra). Includes harness, Docker/Compose configuration, archived fixtures, expected outputs, reference artifacts, raw run records, and report-generation scripts for the PVLDB 2027 EA&B submission.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Saad, Motaz",
+      "affiliation": "University of Salento",
+      "orcid": "0000-0002-1080-7276"
+    },
+    {
+      "name": "Rucco, Chiara",
+      "affiliation": "University of Salento",
+      "orcid": "0009-0000-4067-0955"
+    },
+    {
+      "name": "Longo, Antonella",
+      "affiliation": "University of Salento",
+      "orcid": "0000-0002-6902-0160"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "data engineering",
+    "data pipelines",
+    "LLM",
+    "benchmark",
+    "orchestration",
+    "Airflow",
+    "n8n",
+    "Dagster",
+    "Prefect",
+    "NiFi",
+    "Kestra"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/datalab-unisalento/genAI4data-eng-artifacts",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
