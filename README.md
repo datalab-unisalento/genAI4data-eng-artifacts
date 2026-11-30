@@ -39,6 +39,9 @@ Each task has a reference output under `fixtures/expected/`; full task specifica
 
 ## Reproduce
 
+Zenodo archive: https://doi.org/10.5281/zenodo.24693165
+
+
 The harness requires Python 3.11+, Docker Compose, Ollama, and a compatible NVIDIA GPU with enough memory for the selected model. Images are pinned by digest in the Docker configuration. Install the package and run the unit tests:
 
 ```sh

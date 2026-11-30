@@ -4,7 +4,7 @@ This document describes how to reproduce the reported benchmark artifacts and pa
 
 ## Repository snapshot
 
-For paper submissions, use a tagged release/archive (GitHub Release + Zenodo DOI when available) rather than a moving branch.
+For paper submissions, use the tagged release/archive rather than a moving branch. Zenodo DOI: https://doi.org/10.5281/zenodo.24693165 (record title: `eab-data-engineering`).
 
 ## Environment
 
